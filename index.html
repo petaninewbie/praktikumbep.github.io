@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Praktik Break Even Point (BEP) - Teknik Komputer dan Jaringan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Arial', sans-serif; }
+        .hero-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .section-bg { background-color: #f8f9fa; }
+        .card { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .calculator-input { border: 1px solid #ccc; border-radius: 8px; padding: 8px; margin: 4px 0; }
+        .toggle { cursor: pointer; padding: 8px; background-color: #4a5568; color: white; border-radius: 8px; }
+        #quiz-msg { font-weight: bold; color: blue; }
+    </style>
+</head>
+<body class="bg-gray-100" id="body">
+    <header class="hero-bg text-white text-center py-10">
+        <h1 class="text-3xl md:text-5xl font-bold mb-4">Modul Praktik Break Even Point (BEP)</h1>
+        <p class="text-lg md:text-xl">Untuk Siswa Kelas XII Teknik Komputer dan Jaringan</p>
+        <button onclick="toggleDarkMode()" class="toggle mt-4">Toggle Dark Mode</button>
+    </header>
+
+    <nav class="bg-blue-600 text-white py-4">
+        <div class="container mx-auto flex justify-center space-x-6">
+            <a href="#intro" class="hover:text-gray-200">Pengantar</a>
+            <a href="#theory" class="hover:text-gray-200">Teori BEP</a>
+            <a href="#practice" class="hover:text-gray-200">Praktik Per Kelompok</a>
+            <a href="#calculator" class="hover:text-gray-200">Kalkulator BEP</a>
+            <a href="#evaluation" class="hover:text-gray-200">Evaluasi</a>
+        </div>
+    </nav>
+
+    <section id="intro" class="section-bg py-10 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-blue-800">Pengantar</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-6">
+                    <img src="Gambar-Break-Even-Point.png" alt="Grafik titik impas dengan garis biaya tetap, garis total biaya, dan garis pendapatan saling berpotongan pada titik BEP" class="rounded-lg shadow-md" />
+                </div>
+                <div class="md:w-1/2 text-gray-700">
+                    <p class="mb-4">Break Even Point (BEP) adalah titik di mana pendapatan dari penjualan sama dengan total biaya yang dikeluarkan. Dalam konteks Teknik Komputer dan Jaringan (TKJ), ini penting untuk menghitung kelayakan bisnis seperti usaha instalasi jaringan, penyewaan komputer, atau layanan IT.</p>
+                    <p>Modul ini dirancang untuk praktik per kelompok, di mana siswa akan menghitung BEP berdasarkan skenario usaha teknologi. Setiap kelompok (3-5 siswa) akan diberi tugas untuk menganalisis dan presentasi hasil.</p>
+                    <p class="font-semibold">Tujuan: Memahami konsep BEP, menghitungnya secara praktis, dan menerapkannya dalam simulasi bisnis TKJ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="theory" class="py-10 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-blue-800">Teori Break Even Point (BEP)</h2>
+            <h3 class="text-xl font-medium mb-4">Rumus Dasar:</h3>
+            <p class="text-gray-700 mb-4">BEP Unit = Biaya Tetap / (Harga Jual per Unit - Biaya Variabel per Unit)</p>
+            <p class="text-gray-700 mb-4">BEP Rupiah = Biaya Tetap / Margin Kontribusi</p>
+            <p class="text-gray-700 mb-6">Dimana Margin Kontribusi = Harga Jual - Biaya Variabel</p>
+
+            <div class="rounded border border-gray-300 p-4 mb-6">
+                <h4 class="font-semibold mb-2">Contoh Sederhana:</h4>
+                <p>Sebuah bisnis instalasi jaringan memiliki:</p>
+                <ul class="list-disc list-inside text-gray-700">
+                    <li>Biaya Tetap: Rp 5.000.000 (sewa ruangan, gaji dasar)</li>
+                    <li>Harga Jual per Proyek: Rp 3.000.000</li>
+                    <li>Biaya Variabel per Proyek: Rp 1.500.000</li>
+                </ul>
+                <p class="mt-2">Margin Kontribusi = 3.000.000 - 1.500.000 = 1.500.000</p>
+                <p>BEP Unit (proyek) = 5.000.000 / 1.500.000 = 3,33 proyek</p>
+                <p class="font-semibold">Artinya, perlu 4 proyek untuk menutup biaya (untuk impas).</p>
+            </div>
+
+            <img src="Break-Even-Point-Graph-HashMicro.png" alt="Diagram kartesius menunjukkan garis biaya total naik secara linier, garis pendapatan naik berdasarkan unit, dan titik potong sebagai BEP pada sumbu x" class="rounded-lg shadow-md w-full" />
+        </div>
+    </section>
+
+    <section id="practice" class="section-bg py-10 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-blue-800">Praktik Per Kelompok</h2>
+            <p class="text-gray-700 mb-6">Setiap kelompok (3-5 siswa) diberi skenario bisnis TKJ. Kelompok harus menghitung BEP, membahas tantangan, dan menyusun presentasi singkat.</p>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="font-semibold mb-2">Skenario 1: Usaha Internet Cafe</h4>
+                    <ul class="list-disc list-inside text-gray-600 mb-4">
+                        <li>Biaya Tetap: Rp 10.000.000/bulan</li>
+                        <li>Harga per Jam: Rp 5.000</li>
+                        <li>Biaya Variabel per Jam: Rp 2.000</li>
+                    </ul>
+                    <p class="text-sm text-gray-500">Kelompok menghitung BEP jam/hari, lalu presentasikan strategi untuk mencapai impas.</p>
+                </div>
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="font-semibold mb-2">Skenario 2: Instalasi Jaringan Rumah</h4>
+                    <ul class="list-disc list-inside text-gray-600 mb-4">
+                        <li>Biaya Tetap: Rp 7.000.000/bulan</li>
+                        <li>Harga per Instalasi: Rp 2.500.000</li>
+                        <li>Biaya Variabel per Instalasi: Rp 1.000.000</li>
+                    </ul>
+                    <p class="text-sm text-gray-500">Kelompok analisis dampak biaya bahan terhadap BEP.</p>
+                </div>
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="font-semibold mb-2">Skenario 3: Layanan Maintenance PC</h4>
+                    <ul class="list-disc list-inside text-gray-600 mb-4">
+                        <li>Biaya Tetap: Rp 8.000.000/bulan</li>
+                        <li>Harga per Layanan: Rp 300.000</li>
+                        <li>Biaya Variabel per Layanan: Rp 100.000</li>
+                    </ul>
+                    <p class="text-sm text-gray-500">Kelompok diskusikan variasi biaya variabel dari proyek ke proyek.</p>
+                </div>
+                <div class="card bg-white p-6 rounded-lg">
+                    <h4 class="font-semibold mb-2">Skenario 4: Penjualan Software Custom</h4>
+                    <ul class="list-disc list-inside text-gray-600 mb-4">
+                        <li>Biaya Tetap: Rp 6.000.000/bulan</li>
+                        <li>Harga per Paket: Rp 4.000.000</li>
+                        <li>Biaya Variabel per Paket: Rp 1.200.000</li>
+                    </ul>
+                    <p class="text-sm text-gray-500">Kelompok eksplorasi bagaimana inovasi dapat menurunkan BEP.</p>
+                </div>
+            </div>
+
+            <p class="mt-6 text-gray-700">Durasi: 60 menit untuk perhitungan dan diskusi, 30 menit untuk presentasi kelompok.</p>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-10 px-6 md:px-12">
+        <div class="max-w-2xl mx-auto bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-800">Kalkulator BEP Interaktif</h2>
+            <label class="block">Biaya Tetap (Rp):</label>
+            <input type="number" id="fixed-cost" class="calculator-input w-full"><br>
+
+            <label class="block">Harga Jual per Unit (Rp):</label>
+            <input type="number" id="selling-price" class="calculator-input w-full"><br>
+
+            <label class="block">Biaya Variabel per Unit (Rp):</label>
+            <input type="number" id="variable-cost" class="calculator-input w-full"><br>
+
+            <button onclick="calculateBEP()" class="bg-blue-600 text-white px-6 py-2 rounded-lg mt-4 hover:bg-blue-700">Hitung BEP</button>
+
+            <div id="result" class="mt-6 p-4 bg-gray-50 rounded"></div>
+        </div>
+    </section>
+
+    <section id="evaluation" class="section-bg py-10 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-6 text-blue-800">Evaluasi dan Quiz</h2>
+            <p class="text-gray-700 mb-6">Jawab pertanyaan berikut untuk mengevaluasi pemahaman Anda:</p>
+            <ol class="list-decimal list-inside text-gray-700 mb-6">
+                <li>Apa itu Break Even Point? (Jawab dalam 50 kata)</li>
+                <li>Hitunglah BEP unit jika biaya tetap Rp 4.000.000, harga jual Rp 500.000, biaya variabel Rp 200.000.</li>
+                <li>Sebutkan faktor yang dapat menurunkan BEP dalam bisnis TKJ.</li>
+            </ol>
+            <button onclick="submitQuiz()" class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700">Submit Jawaban (Simulasi)</button>
+            <div id="quiz-msg" class="mt-4"></div>
+        </div>
+    </section>
+
+    <footer class="bg-blue-600 text-white text-center py-4">
+        <p>&copy; 2023 Modul TKJ - Dibuat untuk Pembelajaran Praktis</p>
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+            const body = document.getElementById('body');
+            body.classList.toggle('dark:bg-gray-900');
+        }
+
+        function calculateBEP() {
+            const fc = parseFloat(document.getElementById('fixed-cost').value);
+            const sp = parseFloat(document.getElementById('selling-price').value);
+            const vc = parseFloat(document.getElementById('variable-cost').value);
+            if (isNaN(fc) || isNaN(sp) || isNaN(vc) || vc >= sp) {
+                document.getElementById('result').innerHTML = '<p class="text-red-500">Input tidak valid. Pastikan biaya variabel < harga jual.</p>';
+                return;
+            }
+            const contributionMargin = sp - vc;
+            const bepUnit = Math.ceil(fc / contributionMargin);
+            const bepRevenue = bepUnit * sp;
+            document.getElementById('result').innerHTML = `
+                <p><strong>BEP Unit:</strong> ${bepUnit} unit</p>
+                <p><strong>BEP Rupiah:</strong> Rp ${bepRevenue.toLocaleString()}</p>
+                <p><small>Margin Kontribusi per Unit: Rp ${contributionMargin.toLocaleString()}</small></p>
+            `;
+        }
+
+        function submitQuiz() {
+            document.getElementById('quiz-msg').textContent = 'Simulasi Submit: Terima kasih! Jawaban Anda telah direkam untuk evaluasi guru.';
+        }
+    </script>
+</body>
+</html>
+</content>
+</create_file>
